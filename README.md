@@ -1,0 +1,2 @@
+# AI--POWERED-RENEWABLE-ENERGY-MONITORING-AND-INTELLIGENT-MANAGEMENT-SYSTEM-FOR-MICROGRIDS-
+Microgrids face challenges in balancing renewable energy generation, electricity consumption and battery storage. This project develops an AI-powered system to monitor energy usage, predict demand, detect shortages and surplus, and recommend efficient energy management strategies to reduce wastage and improve clean energy utilisation.
